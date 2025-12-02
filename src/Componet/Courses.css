@@ -1,0 +1,66 @@
+.banner{ 
+    background-color: #3e7f91; 
+}
+.newConta{
+    display: flex;
+    padding-top: 4vw;
+    padding-bottom: 2vw;
+}
+.left img{
+    height: auto;
+    width: 24.5vw;
+}
+.solgan {
+    font-family: "bold";
+    color: white;
+    text-align: center;
+}
+
+@media only screen and (max-width : 766px) {
+    .newConta{
+       display: flex;
+       flex-direction: column;
+       text-align: center;
+    }
+    .left img{
+        padding-top: 2vw;
+        height: auto;
+        width: 50vw;
+    }
+    .solgan {
+        padding-top: 2vw;
+        font-size: 4.5vw;
+    }
+}
+
+
+
+@media screen and (min-width: 767px) and (max-width:1024px) {
+    .newConta{
+        padding-top: 5vw;
+    }
+    .left img{
+        height: auto;
+        width: 28vw;
+        margin-left: 10vw;
+    }
+    .solgan {
+        font-size: 4vw;
+        margin-left: 22vw;
+    }
+}
+
+@media screen and (min-width:1025px) {
+   
+   
+    .left img{
+        height: auto;
+        width: 24.5vw;
+        margin-left: 8vw;
+    }
+    .solgan {
+        font-size: 3.8vw;
+        margin-left: 22vw;
+    }
+
+}

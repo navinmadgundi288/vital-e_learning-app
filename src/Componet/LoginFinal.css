@@ -1,0 +1,371 @@
+.login_main{
+    width: 100%;
+}
+.login_left{
+    width: 33vw;
+    height: auto;
+    padding-top: 100vh;
+    background-color: #3e7f91;
+}
+.right_log{
+    display: flex;
+    position: absolute;
+    border: 2px solid white;
+    box-shadow: 0px 2px 15px 3px rgba(0, 0, 0, 0.3);
+}
+.left_logo{
+    flex: 40%;
+}
+
+.left_logo h1{
+    position: absolute;
+    font-family: "bold";
+    color: transparent;
+    -webkit-text-stroke: 1.5px white;
+    text-shadow: none;
+}
+.left_logo h5{
+    font-family: "regular";
+    color: white;
+    text-align: center;
+}
+.form_login{
+    flex: 60%;
+    display: inline-block;
+}
+.form_login h1{
+    text-align: center;
+    font-family: "bold";
+}
+.form_login input{
+    border: none;
+    outline: none;  
+}
+.login_labels label{
+    font-family: "regular";
+}
+.log_user{
+    background: #f4f4f4;
+    background-image: url('../img/illustration-of-human-icon-user-symbol-icon-modern-design-on-blank-background-free-vector.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: left;
+    background-position-x: 1.7vw;
+    font-family: "regular";
+}
+
+.log_pass{
+    background: #f4f4f4;
+    background-image: url('../img/password-icon-protection-illustration-sign-security-symbol-or-logo-vector.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: left;
+    background-position-x: 1.7vw;
+    font-family: "regular";
+}
+
+.button_container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button_log{
+    border: none;
+    background-color: #3e7f91;
+    color: white;
+    font-family: "medium";
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 768px){
+    .login_left{
+        width: 100%;
+        height: 45vw;
+        padding: 0;
+    }
+    .right_log{
+        display: block;
+        position: relative;
+        top: -35vw;
+        left: 10%;
+        width: 80%;
+    }
+    .left_logo{
+        display: flex;
+        margin-top: 1vw;
+    }
+    .border_logo_log{
+        margin-top: 1vw;
+        width: 33vw;
+        margin-left: 1vw;
+    }
+    .left_logo h1{
+        margin-top: 9.5vw;
+        right: 8vw;
+        font-size: 8vw;
+        -webkit-text-stroke: 1.2px white;
+    }
+    .left_logo h5 {
+        position: absolute;
+        top: 19vw;
+        right: 9vw;
+        font-size: 2.8vw;
+    }
+    .form_login{
+        margin-top: 6%;
+        margin-left: 18%;
+    }
+    .form_login h1{
+        font-size: 5.5vw;
+        margin-left: 3vw;
+        margin-top: 1vh;
+    }
+    .login_labels{
+        margin-top: 3%;
+    }
+    .login_labels label{
+        font-size: 3.5vw;
+    }
+    .form_login input{
+        padding-left: 8vw;
+        padding-top: 2vw;
+        padding-bottom: 2vw;
+    }
+    .log_user, .log_pass {
+        width: 50vw;
+        height: 6vw;
+        background-size: 5vw 5vw;
+        margin-bottom: 2vw;
+        font-size: 3vw;
+        font-family: "regular";
+    }
+    .button_container{
+        width: 98%;
+        margin-top: 3vh;
+        margin-bottom: 5vw;
+    }
+    .button_log{
+        font-size: 3vw;
+    border-radius: 3px;
+    padding: 0.8vw 2vw;
+    }
+}
+@media screen and (max-width: 480px){
+    .login_left{
+        width: 100%;
+        height: 45vw;
+        padding: 0;
+    }
+    .right_log{
+        display: block;
+        position: relative;
+        top: -35vw;
+        left: 10%;
+        width: 80%;
+    }
+    .left_logo{
+        display: flex;
+        margin-top: 1vw;
+    }
+    .border_logo_log{
+        margin-top: 1vw;
+        width: 33vw;
+        margin-left: 1vw;
+    }
+    .left_logo h1{
+        margin-top: 9.5vw;
+        right: 8vw;
+        font-size: 8vw;
+        -webkit-text-stroke: 1px white;
+    }
+    .left_logo h5 {
+        position: absolute;
+        top: 19vw;
+        right: 9vw;
+        font-size: 2.8vw;
+    }
+    .form_login{
+        margin-top: 6%;
+        margin-left: 18%;
+    }
+    .form_login h1{
+        font-size: 5.5vw;
+        margin-left: 3vw;
+        margin-top: 1vh;
+    }
+    .login_labels{
+        margin-top: 3%;
+    }
+    .login_labels label{
+        font-size: 3.5vw;
+    }
+    .form_login input{
+        padding-left: 8vw;
+        padding-top: 2vw;
+        padding-bottom: 2vw;
+    }
+    .log_user, .log_pass {
+        width: 50vw;
+        height: 6vw;
+        background-size: 5vw 5vw;
+        margin-bottom: 2vw;
+        font-size: 3vw;
+        
+    }
+    .button_container{
+        width: 98%;
+        margin-top: 3vh;
+        margin-bottom: 5vw;
+    }
+    .button_log{
+        font-size: 3vw;
+    border-radius: 3px;
+    padding: 0.8vw 2vw;
+    }
+}
+@media screen and (min-width: 769px) and (max-width: 1024px){
+    .login_left{
+        width: 33vw;
+        height: auto;
+        padding-top: 50%;
+        background-color: #3e7f91;
+    }
+    .right_log{
+        top: 12vw;
+        left: 10%;
+        width: 76%;
+        padding: 2vw 0;
+    }
+    .border_logo_log{
+        width: 15vw;
+        margin-left: 3.2vw;
+        margin-top: 6vw;
+        display: flex;
+    }
+    .left_logo h1{
+        margin-top: -2.8vw;
+        font-size: 4vw;
+        margin-left: 2.15vw;
+    }
+    .left_logo h5{
+        font-size: 1.5vw;
+        margin-right: 8vw;
+        margin-top: 1.5vw;
+    }
+    .form_login h1{
+        font-size: 3vw;
+        width: 84%;
+        margin-top: 3vw;
+    }
+    .form_login input{
+        padding-left: 5vw;
+    }
+    .login_labels{
+        margin-top: 2vw;
+    }
+    .login_labels label{
+        font-size: 2.2vw;
+    }
+    .log_user{
+        width: 38vw;
+        height: 3.5vw;
+        font-size: 16px;
+        background-size: 2.5vw 2.5vw;
+        background-position-x: 1.7vw;
+      
+    }
+    .log_pass{
+        width: 38vw;
+        height: 3.5vw;
+        font-size: 16px;
+        background-size: 2.8vw 2.8vw;
+        background-position-x: 1.4vw;
+        
+    }
+    .button_container{
+        margin-top: 5vh;
+        margin-bottom: 2.5vw;
+        width: 88%;
+    }
+    
+    .button_log{
+        font-size: 2vw;
+        border-radius: 5px;
+        padding: 0vw 1.5vw;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .login_left{
+        width: 33vw;
+        height: auto;
+        padding-top: 50%;
+        background-color: #3e7f91;
+    }
+    .right_log{
+        top: 8vw;
+        left: 10%;
+        width: 76%;
+        padding: 2vw 0;
+    }
+    .border_logo_log{
+        width: 15vw;
+        margin-left: 3.2vw;
+        margin-top: 4rem;
+        display: flex;
+    }
+    .left_logo h1{
+        margin-top: -2.8vw;
+        font-size: 4vw;
+        margin-left: 2.15vw;
+    }
+    .left_logo h5{
+        font-size: 1.5vw;
+        margin-right: 8vw;
+        margin-top: 1.5vw;
+    }
+    .form_login h1{
+        font-size: 3vw;
+        width: 84%;
+        margin-top: 3vw;
+    }
+    .form_login input{
+        padding-left: 5vw;
+    }
+    .login_labels{
+        margin-top: 2vw;
+    }
+    .login_labels label{
+        font-size: 2.2vw;
+    }
+    .log_user{
+        width: 38vw;
+        height: 3.5vw;
+        font-size: 16px;
+        background-size: 2.5vw 2.5vw;
+        background-position-x: 1.7vw;
+      
+    }
+    .log_pass{
+        width: 38vw;
+        height: 3.5vw;
+        font-size: 16px;
+        background-size: 2.8vw 2.8vw;
+        background-position-x: 1.4vw;
+        
+    }
+    .button_container{
+        margin-top: 5vh;
+        margin-bottom: 2.5vw;
+        width: 88%;
+    }
+    
+    .button_log{
+        font-size: 2vw;
+        border-radius: 5px;
+        padding: 0vw 1.5vw;
+    }
+}

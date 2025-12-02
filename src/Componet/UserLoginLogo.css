@@ -1,0 +1,448 @@
+.navbar {
+  box-shadow: 0 8px 20px -10px black;
+}
+
+.img {
+  height: auto;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.vitalcode {
+  background: linear-gradient(to right, #7ac5da, #3e7f91);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'bold';
+  cursor: pointer;
+}
+
+.inline-text {
+  display: inline-block;
+}
+
+.nav_btn-user {
+  list-style: none;
+  display: inline-block;
+  position: absolute;
+  vertical-align: middle;
+}
+
+.nav_btn-user li {
+  display: inline-block;
+}
+
+.bars-user,
+.sidebar_nav-user {
+  display: none;
+}
+
+#Quiz {
+  color: #494f50;
+  font-family: "light";
+  display: inline-block;
+}
+
+#Contact {
+  color: #494f50;
+  font-family: "light";
+  display: inline-block;
+}
+
+#Login {
+  color: #494f50;
+  border: 2px solid #3e7f91;
+  font-family: "bold";
+  display: inline-block;
+  background-color: white;
+}
+
+#Login , #Signup{
+  border-radius: 6px;
+  padding: 10px 16px;
+}
+#Signup {
+  color: white;
+  /* background-color: #494f50; */
+  background-color: rgb(62, 127, 145);
+  font-family: "bold";
+  display: inline-block;
+  border: 2px solid rgb(62, 127, 145);
+}
+
+#Courses {
+  color: #494f50;
+  font-family: "bold";
+
+}
+
+
+.link {
+  text-decoration: none;
+  /* Remove default underline */
+  /* Make sure it inherits the color */
+}
+
+.link:hover {
+  text-decoration: none;
+  /* Remove underline on hover */
+}
+
+.link button {
+  text-decoration: none !important;
+}
+
+.link button:hover {
+  text-decoration: none !important;
+}
+.user_login img{
+  height: 30px;
+  width: 30px;
+  border: 2px solid #475f7b;
+  border-radius: 50%;
+}
+
+
+@media screen  and (max-width: 768px) {
+  
+  .navbar{
+    height: 50px;
+  }
+  .img{
+    width: 4vw;
+    margin-left: 3vw;
+  }
+  .vitalcode{
+    font-size: 2.9vw;
+    text-decoration: transparent;
+  }
+  .inline-text {
+    margin-top: 0.2vw;
+    margin-left: 0.938vw;
+  }
+
+  .nav_btn-user {
+    display: none;
+  }
+
+  .shadow-md {
+    box-shadow: 0px 5px 10px rgba(90, 116, 148, 0.3);
+  }
+
+  .sidebar{
+    width: 30%;
+    min-height: 100vh;
+    box-shadow: 0px 4px 8px rgb(0 0 0 / 16%);
+    background-color: #fff;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    z-index: 4;
+    transition: 0.5s;
+    display: inline;
+  }
+
+  .sidebar.active {
+    right: 0;
+  }
+
+  .sd-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw;
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    transition: 0.5s;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 3;
+  }
+
+  .sidebar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .sd-body {
+    overflow-x: hidden;
+    text-align: center;
+  }
+
+  .sd-body ul {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 0;
+  }
+
+  .sd-body ul li {
+    list-style: none;
+    font-size: 2.8vw;
+    padding-bottom: 10px;
+  }
+
+  .sd-body ul li .sd-link {
+    display: inline-block;
+    width: 100%;
+    color: #475f7b;
+    background-color: #e5e8ec;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .bars {
+    display: block;
+    font-size: 3.2vw;
+    color: #3e7f91;
+    
+  }
+ 
+  .bar_open-user {
+    margin-right: 3vw;
+    position: absolute;
+    right: 0;
+    top: 0.4rem;
+  }
+
+  #Login {
+    border: 1.5px solid #3e7f91;
+    padding: 5px 18px;
+    font-size: 2.8vw;
+  }
+
+  #Signup {
+    font-size: 2.8vw;
+    padding: 5px 16px;
+  }
+.user_login_bar img{
+  height: 35px;
+  width: 35px;
+  border: 2px solid #475f7b;
+  border-radius: 50%;
+}
+
+}
+
+@media screen  and (max-width: 480px){
+  .navbar{
+    height: 10vw;
+  }
+  .img{
+    position: absolute;
+    width: 6vw;
+    margin-left: 4vw;
+  }
+  .vitalcode{
+    position: absolute;
+    top: 2.25vw;
+    left: 11.5vw;
+    font-size: 4vw;
+  }
+  .inline-text {
+    margin-top: 0.5vw;
+    margin-left: 0.938vw;
+  }
+
+  .nav_btn-user {
+    display: none;
+  }
+
+  .shadow-md {
+    box-shadow: 0px 5px 10px rgba(90, 116, 148, 0.3);
+  }
+
+  .sidebar {
+    width: 30%;
+    min-height: 100vh;
+    box-shadow: 0px 4px 8px rgb(0 0 0 / 16%);
+    background-color: #fff;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    z-index: 4;
+    transition: 0.5s;
+    display: inline;
+  }
+
+  .sidebar.active {
+    right: 0;
+  }
+
+  .sd-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw;
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    transition: 0.5s;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 3;
+  }
+
+  .sidebar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .sd-body {
+    overflow-x: hidden;
+    text-align: center;
+  }
+
+  .sd-body ul {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 0;
+  }
+
+  .sd-body ul li {
+    list-style: none;
+    font-size: 2.8vw;
+    padding-bottom: 10px;
+  }
+
+  .sd-body ul li .sd-link {
+    display: inline-block;
+    width: 100%;
+    color: #475f7b;
+    background-color: #e5e8ec;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .bars {
+    display: block;
+    font-size: 3.2vw;
+    color: #3e7f91;
+    
+  }
+ 
+  .bar_open {
+    margin-right: 3vw;
+    position: absolute;
+    right: 0;
+    top: 0.4rem;
+  }
+
+  #Login {
+    border: 1px solid #3e7f91;
+    padding: 4px 12px;
+    font-size: 2.8vw;
+  }
+
+  #Signup {
+    font-size: 2.8vw;
+    padding: 4px 10px;
+  }
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .img {
+    width: 4vw;
+    margin-left: 3.5vw;
+  }
+
+  .vitalcode {
+    font-size: 2.5vw;
+    position: relative;
+  }
+
+  #Login,
+  #Signup {
+    font-size: 1.5vw;
+    border-radius: 0.4vw;
+    padding: 0.5vw 0.8vw;
+  }
+
+  .navbar {
+    border-bottom: 0.1vw solid transparent;
+    border-top: 0vw solid transparent;
+  }
+
+  #Contact,
+  #Quiz {
+    font-size: 1.7vw;
+  }
+
+  .inline-text {
+    margin-top: 0.4vw;
+    margin-left: 0.938vw;
+  }
+
+  .nav_btn-user {
+    right: 5vw;
+
+  }
+
+  .nav_btn-user li {
+    margin: 0px 0.938vw;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .img {
+    width: 3.1vw;
+    margin-left: 2.5vw;
+  }
+
+  .vitalcode {
+    font-size: 2.2vw;
+    position: absolute;
+    top: 0.4rem;
+  }
+
+  #Login,
+  #Signup {
+    font-size: 1.2vw;
+    border-radius: 0.375vw;
+    padding: 0.5vw 0.875vw;
+   
+  }
+
+  .navbar {
+    border-bottom: 0.15vw solid transparent;
+    border-top: 0.15vw solid transparent;
+  }
+
+  #Contact,
+  #Quiz {
+    font-size: 1.4vw;
+  }
+
+  .inline-text {
+    margin-top: 0.4vw;
+    margin-left: 0.938vw;
+  }
+
+  .nav_btn-user {
+    right: 2vw;
+
+  }
+
+  .nav_btn-user li {
+    margin: 0px 0.938vw;
+  }
+}
+
+
+

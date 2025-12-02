@@ -1,0 +1,392 @@
+.contact-us-container {
+  display: flex;
+  box-shadow: 0 0.25vw 0.50vw rgba(0, 0, 0, 0.5);
+
+}
+
+.contact-us-form-column {
+  flex: 1;
+  background-color: #3e7f91;
+  box-sizing: border-box;
+  /* Include padding and border in the width */
+}
+
+.form-row {
+  font-family: "regular";
+}
+
+.form-row h2 {
+  color: #fff;
+  font-family: "bold";
+}
+
+
+
+.form-row input {
+  border: 1px solid #ccc;
+  border-radius: 1vw;
+}
+
+
+
+.form-row button {
+  background-color: #3e7f91;
+  color: white;
+  font-family: "bold";
+}
+
+
+
+.image-column {
+  flex: 1;
+  display: flex;
+  box-sizing: border-box;
+}
+
+
+
+
+.address-container {
+  display: flex;
+  box-shadow: 0 0.25vw 0.50vw rgba(0, 0, 0, 0.5);
+}
+
+.address-form-column {
+  flex: 1;
+  background-color: #3e7f91;
+  box-sizing: border-box;
+  /* Include padding and border in the width */
+}
+
+
+
+.address-form-row label {
+  color: #fff;
+  font-family: "regular";
+}
+
+
+.address-form-row h2 {
+  font-family: "bold";
+  color: white;
+}
+
+.address-image-column {
+  flex: 1;
+  display: flex;
+  box-sizing: border-box;
+  /* Include padding and border in the width */
+  justify-content: center;
+  /* Center the content horizontally */
+}
+
+.address-image-column img {
+  width: 65%;
+  height: auto;
+  align-self: center;
+  /* Center the image vertically */
+  /* box-shadow: 0 0.25vw 0.50vw rgba(0, 0, 0, 0.5); */
+}
+
+.map_container {
+  display: flex;
+  box-shadow: 0 0.25vw 0.50vw rgba(0, 0, 0, 0.5);
+}
+
+.FaLocationDot{
+  font-size: 2vw;
+  color: white;
+  margin-top: -5.9vw;
+}
+.FaPhone{
+  font-size: 2vw;
+  color: white;
+  margin-top: -0.5vw;
+}
+.MdOutlineMail{
+  font-size: 2.5vw;
+  color: white;
+  margin-top: -0.5vw;
+}
+@media only screen and (max-width : 766px){
+  .contact-us-container{
+    display: flex;
+    flex-direction: column-reverse;
+    border-radius: 2.5vw;
+    margin: 5vw 10vw;
+    width: 80%;
+  }
+  .image-column img{
+    width: 50vw;
+    height: auto;
+    margin-left: 18%;
+  }
+  .contact-us-form-column{
+    padding-top: 2vw;
+    /* padding-left: 0vw; */
+    margin-top: -3vw;
+    border-top-left-radius: 2.5vw;
+    border-bottom-right-radius: 2.5vw;
+    padding-bottom: 2vw;
+    text-align: center;
+  }
+  .form-row {
+    margin-top: 1vw;
+  }
+  .form-row input {
+    width: calc(50vw - 2vw);
+    /* Adjusted width to account for padding */
+    padding: 0.8vw;
+    margin-top: 1vw;
+    outline: none;
+    font-size: 2vw;
+  }
+  .form-row h2{
+    font-size: 5vw;
+  }
+  .form-row button {
+    padding: 1vw 1vw;
+    border: 1.5px solid white;
+    border-radius: 1vw;
+    font-size: 2vw;
+    margin-top: 1.5vw;
+  }
+
+  .address-container{
+    display: flex;
+    flex-direction: column;
+    border-radius: 2.5vw;
+    margin: 5vw;
+    margin: 5vw 10vw;
+    width: 80%;
+  }
+  .address-image-column{
+    padding: 2vw;
+    border-top-right-radius: 2.5vw;
+    border-bottom-left-radius: 2.5vw;
+    margin-top: -5vw;
+    
+  }
+  .address-image-column img{
+    margin-top: 3vw;
+    width: 36vw;
+  height: auto;
+  align-self: center;
+
+  }
+  .address-form-column{
+    padding: 2vw 4vw;
+    border-top-left-radius: 2.5vw;
+    border-bottom-right-radius: 2.5vw;
+  }
+  .address-form-row{
+    text-align: start;
+    padding-left: 15%;
+    padding-bottom: 1vw;
+  }
+  .address-form-row h2{
+    padding-top: 3vw;
+    font-size: 5vw;
+  }
+  .address-form-row label{
+    font-size: 2.5vw;
+    margin-left: 2vw;
+  }
+  .FaLocationDot{
+    font-size: 2.2vw;
+    color: white;
+    margin-top: -8.2vw;
+  }
+  .FaPhone{
+    font-size: 2.2vw;
+    color: white;
+    margin-top: -0.5vw;
+  }
+  .MdOutlineMail{
+    font-size: 2.8vw;
+    color: white;
+    margin-top: -0.5vw;
+  }
+  .map_container {
+    margin: 5vw 10vw;
+    height: 70vw;
+  }
+}
+
+@media screen and (min-width: 767px) and (max-width: 1024px) {
+  .contact-us-container {
+    border-radius: 2.5vw;
+    margin: 5vw;
+  }
+
+  .contact-us-form-column {
+    padding-top: 2vw;
+    padding-left: 6vw;
+    border-top-left-radius: 2.5vw;
+    border-bottom-right-radius: 2.5vw;
+  }
+
+  .form-row {
+    margin-top: 0.6vw;
+  }
+
+  .form-row input {
+    width: calc(30vw - 2vw);
+    /* Adjusted width to account for padding */
+    padding: 0.8vw;
+    margin-top: 1vw;
+    outline: none;
+  }
+
+  .form-row button {
+    padding: 1vw 1vw;
+    border: 2px solid white;
+    border-radius: 1vw;
+    font-size: 1.2vw;
+    margin-top: 1.5vw;
+  }
+
+  .image-column {
+    padding: 2vw;
+    border-top-right-radius: 2.5vw;
+    border-bottom-right-radius: 2.5vw;
+  }
+  .image-column img {
+    width: 100%;
+    height: auto;
+  }
+  .address-container {
+    border-radius: 2.5vw;
+    margin: 5vw;
+    margin-top: -2vw;
+  }
+  .address-form-column {
+    padding: 2vw;
+    border-top-right-radius: 2.5vw;
+    border-bottom-left-radius: 2.5vw;
+  }
+  .address-form-row {
+    margin-top: 1vw;
+  }
+  .address-form-row label {
+    font-size: 1.8vw;
+    margin-left: 1.5vw;
+  }
+  .address-form-row input {
+    width: calc(40vw - 2vw);
+    /* Adjusted width to account for padding */
+    padding: 1vw;
+    margin-top: 1vw;
+    outline: none;
+  }
+  .map_container {
+    margin: 5vw;
+    margin-top: -2vw;
+    height: 28vw;
+  }
+  .FaLocationDot{
+    font-size: 2vw;
+    color: white;
+    margin-top: -6vw;
+  }
+  .FaPhone{
+    font-size: 2vw;
+    color: white;
+    margin-top: -0.5vw;
+  }
+  .MdOutlineMail{
+    font-size: 2.5vw;
+    color: white;
+    margin-top: -0.5vw;
+  }
+}
+
+@media screen and (min-width:1025px) {
+  .contact-us-container {
+    border-radius: 2.5vw;
+    margin: 5vw;
+  }
+
+  .contact-us-form-column {
+    padding-top: 2vw;
+    padding-left: 6vw;
+    border-top-left-radius: 2.5vw;
+    border-bottom-right-radius: 2.5vw;
+  }
+
+  .form-row {
+    margin-top: 1vw;
+  }
+
+  .form-row input {
+    width: calc(30vw - 2vw);
+    ;
+    /* Adjusted width to account for padding */
+    padding: 0.8vw;
+    margin-top: 1vw;
+    outline: none;
+  }
+
+  .form-row button {
+    padding: 1vw 1vw;
+    border: 2px solid white;
+    border-radius: 1vw;
+    font-size: 1.2vw;
+    margin-top: 1.5vw;
+  }
+
+  .image-column {
+    padding: 2vw;
+    border-top-right-radius: 2.5vw;
+    border-bottom-right-radius: 2.5vw;
+  }
+  .image-column img {
+    width: 100%;
+    height: auto;
+  
+  }
+  .address-container {
+    border-radius: 2.5vw;
+    margin: 5vw;
+    margin-top: -2vw;
+  }
+  .address-form-column {
+    padding: 2vw;
+    border-top-right-radius: 2.5vw;
+    border-bottom-left-radius: 2.5vw;
+  }
+  .address-form-row {
+    margin-top: 1vw;
+  }
+  .address-form-row label {
+    font-size: 1.8vw;
+    margin-left: 1.5vw;
+  }
+  .address-form-row input {
+    width: calc(40vw - 2vw);
+    /* Adjusted width to account for padding */
+    padding: 1vw;
+    margin-top: 1vw;
+    outline: none;
+  }
+  .map_container {
+    margin: 5vw;
+    margin-top: -2vw;
+    height: 28vw;
+  }
+  .FaLocationDot{
+    font-size: 2vw;
+    color: white;
+    margin-top: -5.9vw;
+  }
+  .FaPhone{
+    font-size: 2vw;
+    color: white;
+    margin-top: -0.5vw;
+  }
+  .MdOutlineMail{
+    font-size: 2.5vw;
+    color: white;
+    margin-top: -0.5vw;
+  }
+}
